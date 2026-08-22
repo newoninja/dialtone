@@ -1,0 +1,26 @@
+[project]
+name = "dialtone"
+version = "0.1.0"
+description = "A latency harness for voice agents that measures the audio, not the API."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Owen Spain" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+keywords = ["voice-ai", "latency", "benchmark", "barge-in", "turn-taking", "telephony", "vad", "speech"]
+
+[project.urls]
+Homepage = "https://github.com/newoninja/dialtone"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["dialtone*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
